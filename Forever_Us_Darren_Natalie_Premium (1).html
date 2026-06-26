@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forever Us • Darren ❤️ Natalie</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#130015,#40002e,#7d0046,#130015);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+color:#fff;overflow-x:hidden}
+@keyframes bg{0%{background-position:0 50%}50%{background-position:100% 50%}100%{background-position:0 50%}}
+#intro{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+h1{font-size:3rem;text-shadow:0 0 15px #fff,0 0 35px #ff4da6;animation:pulse 2s infinite alternate}
+@keyframes pulse{to{text-shadow:0 0 25px #fff,0 0 60px #ff4da6}}
+p{line-height:1.8}
+.card{max-width:900px;margin:25px auto;padding:25px;background:rgba(255,255,255,.08);border-radius:22px;backdrop-filter:blur(12px);box-shadow:0 0 30px rgba(255,77,166,.6)}
+button{padding:12px 24px;border:none;border-radius:30px;background:#ff4da6;color:#fff;font-size:17px;box-shadow:0 0 20px #ff4da6;cursor:pointer}
+#hearts{position:fixed;inset:0;pointer-events:none}
+.heart{position:absolute;color:#ff77b7;animation:rise linear infinite}
+@keyframes rise{from{transform:translateY(110vh)}to{transform:translateY(-10vh)}}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<div id="hearts"></div>
+
+<section id="intro">
+<h1>Darren ❤️ Natalie</h1>
+<h2 style="margin:20px">Forever Begins With You</h2>
+<button onclick="start()">Open My Heart ❤️</button>
+</section>
+
+<div id="content" class="hidden">
+<div class="card">
+<h2>💌 My Dearest Natalie</h2>
+<p>
+Natalie, words can never fully describe how much you mean to me.
+Every smile you give me becomes a memory I never want to lose.
+You have shown me kindness, patience, and love, and I will always be grateful for that.
+When I think about my future, I hope you're in every chapter.
+I want to celebrate your victories, comfort you during difficult moments,
+laugh with you, grow with you, and make beautiful memories together.
+You are one of the greatest blessings in my life, and every day I thank God for you.
+No matter how many sunsets we watch or how many conversations we have,
+I know my heart will continue choosing you.
+</p>
+</div>
+
+<div class="card">
+<h2>🥺 From My Heart... I'm Sorry</h2>
+<p>
+Natalie, I'm sincerely sorry for the moments I hurt you.
+I know that apologies alone cannot erase pain, but I hope they can be the beginning of healing.
+You deserve someone who listens, understands, and values your feelings.
+I promise to keep learning from my mistakes and to become a better version of myself.
+Thank you for every smile, every memory, and every chance you've given me.
+Whether today is easy or difficult, please remember that you are deeply appreciated.
+</p>
+</div>
+
+<div class="card">
+<h2>❤️ My Promises</h2>
+<ul>
+<li>I will respect you.</li>
+<li>I will always try to communicate honestly.</li>
+<li>I will support your dreams.</li>
+<li>I will protect your heart.</li>
+<li>I will keep choosing you every day.</li>
+<li>I will never stop loving you.</li>
+</ul>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>🎵 Our Song</h2>
+<p>Add <b>love-song.mp3</b> next to this HTML file.</p>
+<audio controls loop>
+<source src="love-song.mp3" type="audio/mpeg">
+</audio>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>🌹 Forever & Always</h2>
+<h1 style="font-size:2rem">I Love You, Natalie ❤️</h1>
+<p style="margin-top:15px">— Yours, Darren</p>
+</div>
+</div>
+
+<script>
+function start(){
+document.getElementById('intro').style.display='none';
+document.getElementById('content').classList.remove('hidden');
+}
+const c=document.getElementById('hearts');
+for(let i=0;i<100;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(12+Math.random()*28)+'px';
+h.style.animationDuration=(5+Math.random()*7)+'s';
+h.style.animationDelay=(-Math.random()*10)+'s';
+c.appendChild(h);
+}
+</script>
+</body>
+</html>
